@@ -978,6 +978,15 @@
         },
         {
           "title": "Stellar Blade"
+        },
+        {
+          "title": "Beyond a Steel Sky"
+        },
+        {
+          "title": "Valheim"
+        },
+        {
+          "title": "Kingdom Come: Deliverance II"
         }
       ],
       "platform": "ps5",
@@ -986,7 +995,7 @@
       "url": "https://github.com/boykopovar/AnyPS5",
       "repo": "boykopovar/AnyPS5",
       "status": "experimental",
-      "note": "Hand-picked from its Game bring-up discussions: games reported as playable (2026-10-30, 2026-11-02, 2026-11-09, 2026-11-16, 2026-11-23)."
+      "note": "Hand-picked from its Game bring-up discussions: games reported as playable (2026-10-30, 2026-11-02, 2026-11-09, 2026-11-16, 2026-11-23, 2026-11-30)."
     },
     {
       "games": [
@@ -3199,6 +3208,112 @@
       "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port",
       "repo": "st4rwhx/Resident-Evil-4-Native-Port",
       "status": "experimental"
+    },
+    {
+      "games": [
+        {
+          "title": "Shadow of the Colossus"
+        }
+      ],
+      "platform": "ps4",
+      "method": "fan_port",
+      "project": "ShadowOfTheColossus-PC",
+      "url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC",
+      "repo": "AjncSystem/ShadowOfTheColossus-PC"
+    },
+    {
+      "games": [
+        {
+          "title": "Super Smash Bros. Ultimate"
+        }
+      ],
+      "platform": "switch",
+      "method": "recomp",
+      "project": "OpenSmash-Ultimate",
+      "url": "https://github.com/OpenSmash-Ultimate/OpenSmash-Ultimate",
+      "repo": "OpenSmash-Ultimate/OpenSmash-Ultimate"
+    },
+    {
+      "games": [
+        {
+          "title": "Metal Gear Solid: The Twin Snakes"
+        }
+      ],
+      "platform": "gamecube",
+      "method": "recomp",
+      "project": "mgs-snakes",
+      "url": "https://github.com/gminustwo/mgs-snakes",
+      "repo": "gminustwo/mgs-snakes"
+    },
+    {
+      "games": [
+        {
+          "title": "Killzone HD"
+        }
+      ],
+      "platform": "ps3",
+      "method": "recomp",
+      "project": "project-vekta",
+      "url": "https://github.com/gustavomorinaga/project-vekta",
+      "repo": "gustavomorinaga/project-vekta"
+    },
+    {
+      "games": [
+        {
+          "title": "Crimson Skies"
+        }
+      ],
+      "platform": "pc",
+      "method": "fan_port",
+      "project": "CSVM",
+      "url": "https://github.com/Laeresh/CSVM",
+      "repo": "Laeresh/CSVM",
+      "status": "experimental"
+    },
+    {
+      "games": [
+        {
+          "title": "Harry Potter and the Philosopher's Stone",
+          "aliases": [
+            "Harry Potter and the Sorcerer's Stone"
+          ]
+        },
+        {
+          "title": "Harry Potter and the Chamber of Secrets"
+        }
+      ],
+      "platform": "pc",
+      "method": "fan_port",
+      "project": "HPEngine",
+      "url": "https://github.com/artemnikonov/hpengine",
+      "repo": "artemnikonov/hpengine"
+    },
+    {
+      "games": [
+        {
+          "title": "AeroGauge"
+        }
+      ],
+      "platform": "n64",
+      "method": "recomp",
+      "project": "aerogauge-recomp",
+      "url": "https://github.com/alondero/aerogauge-recomp",
+      "repo": "alondero/aerogauge-recomp"
+    },
+    {
+      "games": [
+        {
+          "title": "Prey (2006)",
+          "aliases": [
+            "PREY"
+          ]
+        }
+      ],
+      "platform": "pc",
+      "method": "fan_port",
+      "project": "openPR06",
+      "url": "https://github.com/themuffinator/openPR06",
+      "repo": "themuffinator/openPR06"
     }
   ]
 }
