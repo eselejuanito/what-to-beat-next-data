@@ -987,6 +987,9 @@
         },
         {
           "title": "Kingdom Come: Deliverance II"
+        },
+        {
+          "title": "Tails of Iron"
         }
       ],
       "platform": "ps5",
@@ -995,7 +998,7 @@
       "url": "https://github.com/boykopovar/AnyPS5",
       "repo": "boykopovar/AnyPS5",
       "status": "experimental",
-      "note": "Hand-picked from its Game bring-up discussions: games reported as playable (2026-10-30, 2026-11-02, 2026-11-09, 2026-11-16, 2026-11-23, 2026-11-30)."
+      "note": "Hand-picked from its Game bring-up discussions: games reported as playable (2026-10-30, 2026-11-02, 2026-11-09, 2026-11-16, 2026-11-23, 2026-11-30, 2026-12-07)."
     },
     {
       "games": [
@@ -1053,9 +1056,9 @@
       ],
       "platform": "ps1",
       "method": "fan_port",
-      "project": "silent-hill-decomp",
-      "url": "https://github.com/SlickAmogus/silent-hill-decomp",
-      "repo": "SlickAmogus/silent-hill-decomp"
+      "project": "sh1pc",
+      "url": "https://github.com/SlickAmogus/sh1pc",
+      "repo": "SlickAmogus/sh1pc"
     },
     {
       "games": [
@@ -1071,30 +1074,6 @@
       "project": "REDRIVER2",
       "url": "https://github.com/OpenDriver2/REDRIVER2",
       "repo": "OpenDriver2/REDRIVER2"
-    },
-    {
-      "games": [
-        {
-          "title": "Metroid Prime"
-        }
-      ],
-      "platform": "gamecube",
-      "method": "fan_port",
-      "project": "MetroidPrimePort",
-      "url": "https://github.com/Odrannnn/MetroidPrimePort",
-      "repo": "Odrannnn/MetroidPrimePort"
-    },
-    {
-      "games": [
-        {
-          "title": "Metroid Prime 2: Echoes"
-        }
-      ],
-      "platform": "gamecube",
-      "method": "fan_port",
-      "project": "MetroidPrime2Port",
-      "url": "https://github.com/Odrannnn/MetroidPrime2Port",
-      "repo": "Odrannnn/MetroidPrime2Port"
     },
     {
       "games": [
@@ -1131,18 +1110,6 @@
       "project": "gr2_pc",
       "url": "https://github.com/HayatoG/gr2_pc",
       "repo": "HayatoG/gr2_pc"
-    },
-    {
-      "games": [
-        {
-          "title": "The Legend of Zelda: Skyward Sword"
-        }
-      ],
-      "platform": "wii",
-      "method": "recomp",
-      "project": "SkyRecomp",
-      "url": "https://github.com/Apolinario-coder/SkyRecomp",
-      "repo": "Apolinario-coder/SkyRecomp"
     },
     {
       "games": [
@@ -2220,18 +2187,6 @@
     {
       "games": [
         {
-          "title": "Rage Racer"
-        }
-      ],
-      "platform": "ps1",
-      "method": "fan_port",
-      "project": "rage-racer-pc",
-      "url": "https://github.com/khasinski/rage-racer-pc",
-      "repo": "khasinski/rage-racer-pc"
-    },
-    {
-      "games": [
-        {
           "title": "SSX Tricky"
         }
       ],
@@ -2465,19 +2420,6 @@
       "project": "fm4-recomp",
       "url": "https://github.com/Alexbeav/fm4-recomp",
       "repo": "Alexbeav/fm4-recomp",
-      "status": "experimental"
-    },
-    {
-      "games": [
-        {
-          "title": "Mario Kart: Double Dash!!"
-        }
-      ],
-      "platform": "gamecube",
-      "method": "recomp",
-      "project": "project-tandem",
-      "url": "https://github.com/badcompany94-rcmp/project-tandem",
-      "repo": "badcompany94-rcmp/project-tandem",
       "status": "experimental"
     },
     {
@@ -3076,18 +3018,6 @@
     {
       "games": [
         {
-          "title": "Ace Combat 6: Fires of Liberation"
-        }
-      ],
-      "platform": "xbox360",
-      "method": "recomp",
-      "project": "GracemeriaRecomp",
-      "url": "https://github.com/Dipshet/GracemeriaRecomp",
-      "repo": "Dipshet/GracemeriaRecomp"
-    },
-    {
-      "games": [
-        {
           "title": "TimeSplitters 2"
         }
       ],
@@ -3314,6 +3244,213 @@
       "project": "openPR06",
       "url": "https://github.com/themuffinator/openPR06",
       "repo": "themuffinator/openPR06"
+    },
+    {
+      "games": [
+        {
+          "title": "Mario Kart Wii"
+        }
+      ],
+      "platform": "wii",
+      "method": "recomp",
+      "project": "kartpad",
+      "url": "https://github.com/chrissotraidis/kartpad",
+      "repo": "chrissotraidis/kartpad"
+    },
+    {
+      "games": [
+        {
+          "title": "The Legend of Zelda: The Wind Waker"
+        }
+      ],
+      "platform": "gamecube",
+      "method": "recomp",
+      "project": "bluewake",
+      "url": "https://github.com/chrissotraidis/bluewake",
+      "repo": "chrissotraidis/bluewake",
+      "status": "experimental"
+    },
+    {
+      "games": [
+        {
+          "title": "Gears of War"
+        },
+        {
+          "title": "Gears of War 2"
+        },
+        {
+          "title": "Gears of War 3"
+        },
+        {
+          "title": "Gears of War: Judgment"
+        }
+      ],
+      "platform": "xbox360",
+      "method": "recomp",
+      "project": "COGBox",
+      "url": "https://github.com/Shagg88/COGBox",
+      "repo": "Shagg88/COGBox"
+    },
+    {
+      "games": [
+        {
+          "title": "Animal Crossing: New Horizons"
+        }
+      ],
+      "platform": "switch",
+      "method": "recomp",
+      "project": "ProjectDodo",
+      "url": "https://github.com/Nycolazs/ProjectDodo",
+      "repo": "Nycolazs/ProjectDodo",
+      "status": "experimental"
+    },
+    {
+      "games": [
+        {
+          "title": "Grand Theft Auto V"
+        }
+      ],
+      "platform": "xbox360",
+      "method": "recomp",
+      "project": "gtav-recomp",
+      "url": "https://github.com/andrewnakas/gtav-recomp",
+      "repo": "andrewnakas/gtav-recomp",
+      "status": "experimental"
+    },
+    {
+      "games": [
+        {
+          "title": "Call of Duty: Black Ops II"
+        }
+      ],
+      "platform": "pc",
+      "method": "recomp",
+      "project": "bo2-mac",
+      "url": "https://github.com/adrbn/bo2-mac",
+      "repo": "adrbn/bo2-mac"
+    },
+    {
+      "games": [
+        {
+          "title": "Parasite Eve"
+        }
+      ],
+      "platform": "ps1",
+      "method": "fan_port",
+      "project": "parasite-eve-pc",
+      "url": "https://github.com/khasinski/parasite-eve-pc",
+      "repo": "khasinski/parasite-eve-pc"
+    },
+    {
+      "games": [
+        {
+          "title": "Gran Turismo 5"
+        }
+      ],
+      "platform": "ps3",
+      "method": "recomp",
+      "project": "gt5-recomp",
+      "url": "https://github.com/MormonFTP-hub/gt5-recomp",
+      "repo": "MormonFTP-hub/gt5-recomp",
+      "status": "experimental"
+    },
+    {
+      "games": [
+        {
+          "title": "Pokémon XD: Gale of Darkness",
+          "aliases": [
+            "Pokémon XD"
+          ]
+        }
+      ],
+      "platform": "gamecube",
+      "method": "fan_port",
+      "project": "Pokemon-XD-PC-Port",
+      "url": "https://github.com/imyourhuckleberryponcho/Pokemon-XD-PC-Port",
+      "repo": "imyourhuckleberryponcho/Pokemon-XD-PC-Port",
+      "status": "experimental"
+    },
+    {
+      "games": [
+        {
+          "title": "Luigi's Mansion 2 HD"
+        }
+      ],
+      "platform": "switch",
+      "method": "recomp",
+      "project": "LM2-Recomp",
+      "url": "https://github.com/williamlavant7-dev/LM2-Recomp",
+      "repo": "williamlavant7-dev/LM2-Recomp"
+    },
+    {
+      "games": [
+        {
+          "title": "Yakuza Kenzan",
+          "aliases": [
+            "Ryu ga Gotoku Kenzan!",
+            "Like a Dragon: Kenzan!"
+          ]
+        }
+      ],
+      "platform": "ps3",
+      "method": "recomp",
+      "project": "Yakuza-Kenzan-Recomp",
+      "url": "https://github.com/IvanBarbosaFilho/Yakuza-Kenzan-Recomp",
+      "repo": "IvanBarbosaFilho/Yakuza-Kenzan-Recomp"
+    },
+    {
+      "games": [
+        {
+          "title": "Grand Theft Auto 2"
+        }
+      ],
+      "platform": "pc",
+      "method": "recomp",
+      "project": "Grand-Theft-Auto-2-Recompiled",
+      "url": "https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled",
+      "repo": "almost-drowned-rat/Grand-Theft-Auto-2-Recompiled"
+    },
+    {
+      "games": [
+        {
+          "title": "The Need for Speed: Special Edition",
+          "aliases": [
+            "The Need for Speed"
+          ]
+        }
+      ],
+      "platform": "pc",
+      "method": "fan_port",
+      "project": "spirited-drive",
+      "url": "https://github.com/BytesNRust/spirited-drive",
+      "repo": "BytesNRust/spirited-drive"
+    },
+    {
+      "games": [
+        {
+          "title": "Tony Hawk's Pro Skater 2x",
+          "aliases": [
+            "Tony Hawk's Pro Skater 2X"
+          ]
+        }
+      ],
+      "platform": "xbox",
+      "method": "recomp",
+      "project": "THPS2X-Recompiled",
+      "url": "https://github.com/almost-drowned-rat/THPS2X-Recompiled",
+      "repo": "almost-drowned-rat/THPS2X-Recompiled"
+    },
+    {
+      "games": [
+        {
+          "title": "WCW vs. nWo: World Tour"
+        }
+      ],
+      "platform": "n64",
+      "method": "recomp",
+      "project": "WCWvsNWOWorldTourRecomp",
+      "url": "https://github.com/jessetbh/WCWvsNWOWorldTourRecomp",
+      "repo": "jessetbh/WCWvsNWOWorldTourRecomp"
     }
   ]
 }
