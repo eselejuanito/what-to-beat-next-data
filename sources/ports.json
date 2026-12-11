@@ -2272,18 +2272,6 @@
     {
       "games": [
         {
-          "title": "Ace Combat 04: Shattered Skies"
-        }
-      ],
-      "platform": "ps2",
-      "method": "fan_port",
-      "project": "ProjectStonehenge",
-      "url": "https://github.com/Onaga00/ProjectStonehenge",
-      "repo": "Onaga00/ProjectStonehenge"
-    },
-    {
-      "games": [
-        {
           "title": "God of War"
         }
       ],
@@ -3269,27 +3257,6 @@
       "url": "https://github.com/chrissotraidis/bluewake",
       "repo": "chrissotraidis/bluewake",
       "status": "experimental"
-    },
-    {
-      "games": [
-        {
-          "title": "Gears of War"
-        },
-        {
-          "title": "Gears of War 2"
-        },
-        {
-          "title": "Gears of War 3"
-        },
-        {
-          "title": "Gears of War: Judgment"
-        }
-      ],
-      "platform": "xbox360",
-      "method": "recomp",
-      "project": "COGBox",
-      "url": "https://github.com/Shagg88/COGBox",
-      "repo": "Shagg88/COGBox"
     },
     {
       "games": [
