@@ -21,7 +21,7 @@ export const HLTB_PLATFORMS = {
   pc: ['PC', 'Mac', 'Linux'], ps1: ['PlayStation'], ps2: ['PlayStation 2', 'Playstation 2'], ps3: ['PlayStation 3'], ps4: ['PlayStation 4'],
   ps5: ['PlayStation 5'], psp: ['PlayStation Portable'], vita: ['PlayStation Vita'], xbox: ['Xbox'], xbox360: ['Xbox 360'],
   nes: ['NES'], snes: ['Super Nintendo'], n64: ['Nintendo 64'], gamecube: ['Nintendo GameCube'], wii: ['Wii'], wiiu: ['Wii U'],
-  switch: ['Nintendo Switch'], gb: ['Game Boy'], gbc: ['Game Boy Color'], gba: ['Game Boy Advance'], nds: ['Nintendo DS'], '3ds': ['Nintendo 3DS'],
+  switch: ['Nintendo Switch'], switch2: ['Nintendo Switch 2'], gb: ['Game Boy'], gbc: ['Game Boy Color'], gba: ['Game Boy Advance'], nds: ['Nintendo DS'], '3ds': ['Nintendo 3DS'],
   genesis: ['Sega Mega Drive/Genesis'], mastersystem: ['Sega Master System'], gamegear: ['Sega Game Gear'], segacd: ['Sega CD'],
   '32x': ['Sega 32X'], saturn: ['Sega Saturn'], dreamcast: ['Dreamcast'], arcade: ['Arcade'], neogeo: ['Neo Geo'], pce: ['TurboGrafx-16'], pcecd: ['TurboGrafx-CD'],
 };

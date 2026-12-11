@@ -3451,6 +3451,57 @@
       "project": "WCWvsNWOWorldTourRecomp",
       "url": "https://github.com/jessetbh/WCWvsNWOWorldTourRecomp",
       "repo": "jessetbh/WCWvsNWOWorldTourRecomp"
+    },
+    {
+      "games": [
+        {
+          "title": "Donkey Kong Bananza"
+        }
+      ],
+      "platform": "switch2",
+      "method": "recomp",
+      "project": "dkb-pc-recomp",
+      "url": "https://github.com/Lucas-blip-png/dkb-pc-recomp",
+      "repo": "Lucas-blip-png/dkb-pc-recomp",
+      "status": "experimental"
+    },
+    {
+      "games": [
+        {
+          "title": "Fire Emblem: Fortune's Weave"
+        }
+      ],
+      "platform": "switch2",
+      "method": "recomp",
+      "project": "fefw-recomp",
+      "url": "https://github.com/metrist38/fefw-recomp",
+      "repo": "metrist38/fefw-recomp"
+    },
+    {
+      "games": [
+        {
+          "title": "Star Fox"
+        }
+      ],
+      "platform": "switch2",
+      "method": "recomp",
+      "project": "SpaceAnimalsRecomp",
+      "url": "https://github.com/SerenityG4K/SpaceAnimalsRecomp",
+      "repo": "SerenityG4K/SpaceAnimalsRecomp",
+      "status": "experimental"
+    },
+    {
+      "games": [
+        {
+          "title": "Mario Kart World"
+        }
+      ],
+      "platform": "switch2",
+      "method": "recomp",
+      "project": "mkw-recomp",
+      "url": "https://github.com/adriadam10/mkw-recomp",
+      "repo": "adriadam10/mkw-recomp",
+      "status": "experimental"
     }
   ]
 }
