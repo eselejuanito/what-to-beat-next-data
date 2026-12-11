@@ -1,0 +1,127 @@
+{
+  "note": "Ports taken out of sources/ports.json, kept so they can come back. reason 'dmca' (GitHub answers 451): only comes back if GitHub unblocks that same repository; never replaced by a copy or re-upload. reason 'gone' (404): comes back if its own author publishes it somewhere else.",
+  "ports": [
+    {
+      "repo": "khasinski/rage-racer-pc",
+      "reason": "dmca",
+      "date": "2026-12-07",
+      "notice": "https://github.com/github/dmca/blob/master/2026/12/2026-12-03-bandai-namco.md",
+      "entry": {
+        "games": [
+          {
+            "title": "Rage Racer"
+          }
+        ],
+        "platform": "ps1",
+        "method": "fan_port",
+        "project": "rage-racer-pc",
+        "url": "https://github.com/khasinski/rage-racer-pc",
+        "repo": "khasinski/rage-racer-pc"
+      }
+    },
+    {
+      "repo": "Onaga00/ProjectStonehenge",
+      "reason": "dmca",
+      "date": "2026-12-11",
+      "notice": "https://github.com/github/dmca/blob/master/2026/12/2026-12-08-ace-combat.md",
+      "entry": {
+        "games": [
+          {
+            "title": "Ace Combat 04: Shattered Skies"
+          }
+        ],
+        "platform": "ps2",
+        "method": "fan_port",
+        "project": "ProjectStonehenge",
+        "url": "https://github.com/Onaga00/ProjectStonehenge",
+        "repo": "Onaga00/ProjectStonehenge"
+      }
+    },
+    {
+      "repo": "Odrannnn/MetroidPrimePort",
+      "reason": "gone",
+      "date": "2026-12-07",
+      "entry": {
+        "games": [
+          {
+            "title": "Metroid Prime"
+          }
+        ],
+        "platform": "gamecube",
+        "method": "fan_port",
+        "project": "MetroidPrimePort",
+        "url": "https://github.com/Odrannnn/MetroidPrimePort",
+        "repo": "Odrannnn/MetroidPrimePort"
+      }
+    },
+    {
+      "repo": "Odrannnn/MetroidPrime2Port",
+      "reason": "gone",
+      "date": "2026-12-07",
+      "entry": {
+        "games": [
+          {
+            "title": "Metroid Prime 2: Echoes"
+          }
+        ],
+        "platform": "gamecube",
+        "method": "fan_port",
+        "project": "MetroidPrime2Port",
+        "url": "https://github.com/Odrannnn/MetroidPrime2Port",
+        "repo": "Odrannnn/MetroidPrime2Port"
+      }
+    },
+    {
+      "repo": "Apolinario-coder/SkyRecomp",
+      "reason": "gone",
+      "date": "2026-12-07",
+      "entry": {
+        "games": [
+          {
+            "title": "The Legend of Zelda: Skyward Sword"
+          }
+        ],
+        "platform": "wii",
+        "method": "recomp",
+        "project": "SkyRecomp",
+        "url": "https://github.com/Apolinario-coder/SkyRecomp",
+        "repo": "Apolinario-coder/SkyRecomp"
+      }
+    },
+    {
+      "repo": "badcompany94-rcmp/project-tandem",
+      "reason": "gone",
+      "date": "2026-12-07",
+      "entry": {
+        "games": [
+          {
+            "title": "Mario Kart: Double Dash!!"
+          }
+        ],
+        "platform": "gamecube",
+        "method": "recomp",
+        "project": "project-tandem",
+        "url": "https://github.com/badcompany94-rcmp/project-tandem",
+        "repo": "badcompany94-rcmp/project-tandem",
+        "status": "experimental"
+      }
+    },
+    {
+      "repo": "Dipshet/GracemeriaRecomp",
+      "reason": "gone",
+      "date": "2026-12-07",
+      "entry": {
+        "games": [
+          {
+            "title": "Ace Combat 6: Fires of Liberation"
+          }
+        ],
+        "platform": "xbox360",
+        "method": "recomp",
+        "project": "GracemeriaRecomp",
+        "url": "https://github.com/Dipshet/GracemeriaRecomp",
+        "repo": "Dipshet/GracemeriaRecomp"
+      }
+    }
+  ]
+}

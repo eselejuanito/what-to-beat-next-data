@@ -3469,6 +3469,32 @@
       "url": "https://github.com/adriadam10/mkw-recomp",
       "repo": "adriadam10/mkw-recomp",
       "status": "experimental"
+    },
+    {
+      "games": [
+        {
+          "title": "Gears of War"
+        },
+        {
+          "title": "Gears of War 2"
+        },
+        {
+          "title": "Gears of War 3"
+        },
+        {
+          "title": "Gears of War: Judgment"
+        }
+      ],
+      "platform": "xbox360",
+      "method": "recomp",
+      "project": "COGBox",
+      "url": "https://gitlab.com/shagg88/cogbox",
+      "hosts": [
+        "linux-x64",
+        "windows-x64"
+      ],
+      "status": "verified",
+      "note": "Moved by its author from GitHub (account suspended) to GitLab, 2026-12-11; systems written by hand."
     }
   ]
 }

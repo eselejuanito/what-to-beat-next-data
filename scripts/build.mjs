@@ -39,7 +39,8 @@ async function get(url, { json = true, headers = {} } = {}) {
       return { ok: false, status: error.cause ? error.cause.code : 'network' };
     });
     if (response.ok) return json ? response.json() : response.text();
-    if (response.status === 404) return null;
+    // 451: GitHub blocked the repository (DMCA). Like a 404, it is not there to read, and trying again changes nothing.
+    if (response.status === 404 || response.status === 451) return null;
     if (attempt === 3) throw new Error(`${url}: ${response.status}`);
     await sleep(5000 * attempt);
   }
@@ -75,8 +76,8 @@ export function hostsOf(name) {
   return [];
 }
 
-export async function ports() {
-  const { ports: list } = JSON.parse(await readFile(join(ROOT, 'sources/ports.json'), 'utf8'));
+export async function ports(list) {
+  list ||= JSON.parse(await readFile(join(ROOT, 'sources/ports.json'), 'utf8')).ports;
   const headers = { Accept: 'application/vnd.github+json', ...(process.env.GITHUB_TOKEN ? { Authorization: `Bearer ${process.env.GITHUB_TOKEN}` } : {}) };
   const out = [];
   for (const port of list) {
@@ -86,6 +87,12 @@ export async function ports() {
       // "latest" skips pre-releases; some projects only publish those (a "continuous" build).
       const latest = await get(`https://api.github.com/repos/${port.repo}/releases/latest`, { headers })
         || ((await get(`https://api.github.com/repos/${port.repo}/releases?per_page=1`, { headers })) || [])[0];
+      // No release at all: a project that publishes none, or one that is gone or blocked. The latter is left
+      // out of the published file (never a dead link), and the weekly review takes it out of the source.
+      if (!latest && !await get(`https://api.github.com/repos/${port.repo}`, { headers })) {
+        console.log(`::warning::ports: ${port.repo} is gone or blocked; left out`);
+        continue;
+      }
       if (latest) {
         hosts = [...new Set(latest.assets.flatMap((asset) => hostsOf(asset.name)))].sort();
         release = { version: latest.tag_name, date: (latest.published_at || '').slice(0, 10) };
