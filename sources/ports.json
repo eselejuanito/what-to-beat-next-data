@@ -30,8 +30,8 @@
       "platform": "pc",
       "method": "fan_port",
       "project": "DevilutionX",
-      "url": "https://github.com/diasurgical/devilutionX",
-      "repo": "diasurgical/devilutionX"
+      "url": "https://github.com/diasurgical/DevilutionX",
+      "repo": "diasurgical/DevilutionX"
     },
     {
       "games": [
@@ -389,7 +389,7 @@
       "method": "fan_port",
       "project": "The Force Engine",
       "url": "https://theforceengine.github.io/",
-      "repo": "luciusDXL/TheForceEngine",
+      "repo": "TheForceEngine/TheForceEngine",
       "hosts": [
         "windows-x64"
       ]
@@ -407,8 +407,8 @@
       "platform": "pc",
       "method": "fan_port",
       "project": "NBlood",
-      "url": "https://github.com/nukeykt/NBlood",
-      "repo": "nukeykt/NBlood"
+      "url": "https://github.com/NBlood/NBlood",
+      "repo": "NBlood/NBlood"
     },
     {
       "games": [
@@ -569,8 +569,8 @@
       "platform": "n64",
       "method": "fan_port",
       "project": "2 Ship 2 Harkinian",
-      "url": "https://github.com/HarbourMasters/2ship2harkinian",
-      "repo": "HarbourMasters/2ship2harkinian"
+      "url": "https://github.com/2ship2harkinian/2ship2harkinian",
+      "repo": "2ship2harkinian/2ship2harkinian"
     },
     {
       "games": [
@@ -620,8 +620,8 @@
       "platform": "n64",
       "method": "fan_port",
       "project": "Perfect Dark port",
-      "url": "https://github.com/fgsfdsfgs/perfect_dark",
-      "repo": "fgsfdsfgs/perfect_dark"
+      "url": "https://github.com/perfect-dark-pc-port/perfect_dark",
+      "repo": "perfect-dark-pc-port/perfect_dark"
     },
     {
       "games": [
@@ -2105,9 +2105,9 @@
       ],
       "platform": "xbox",
       "method": "recomp",
-      "project": "doaxvb-re",
-      "url": "https://github.com/NoRain211/doaxvb-re",
-      "repo": "NoRain211/doaxvb-re"
+      "project": "ShizzoX",
+      "url": "https://github.com/NoRain211/ShizzoX",
+      "repo": "NoRain211/ShizzoX"
     },
     {
       "games": [
@@ -2117,9 +2117,9 @@
       ],
       "platform": "xbox",
       "method": "recomp",
-      "project": "doa2u-re",
-      "url": "https://github.com/NoRain211/doa2u-re",
-      "repo": "NoRain211/doa2u-re"
+      "project": "Shizzo2U",
+      "url": "https://github.com/NoRain211/Shizzo2U",
+      "repo": "NoRain211/Shizzo2U"
     },
     {
       "games": [
@@ -2612,9 +2612,9 @@
       ],
       "platform": "gamecube",
       "method": "fan_port",
-      "url": "https://github.com/chasem-dev/colosseum-launcher",
-      "repo": "chasem-dev/colosseum-launcher",
-      "project": "colosseum-launcher"
+      "url": "https://github.com/chasem-dev/orre-launcher",
+      "repo": "chasem-dev/orre-launcher",
+      "project": "orre-launcher"
     },
     {
       "games": [
@@ -2648,9 +2648,9 @@
       ],
       "platform": "xbox",
       "method": "recomp",
-      "url": "https://github.com/NoRain211/doa3-re",
-      "repo": "NoRain211/doa3-re",
-      "project": "doa3-re"
+      "url": "https://github.com/NoRain211/Shizzo3",
+      "repo": "NoRain211/Shizzo3",
+      "project": "Shizzo3"
     },
     {
       "games": [
@@ -2916,29 +2916,6 @@
       "project": "Far Cry Instincts Recomp",
       "url": "https://github.com/bassobr/Far-Cry-Instincts-Recomp",
       "repo": "bassobr/Far-Cry-Instincts-Recomp"
-    },
-    {
-      "games": [
-        {
-          "title": "The Terminator: SkyNET",
-          "aliases": [
-            "SkyNET",
-            "Terminator: SkyNET"
-          ]
-        },
-        {
-          "title": "The Terminator: Future Shock",
-          "aliases": [
-            "Future Shock",
-            "Terminator: Future Shock"
-          ]
-        }
-      ],
-      "platform": "pc",
-      "method": "fan_port",
-      "project": "skynet-godot",
-      "url": "https://github.com/nautilusbits/skynet-godot",
-      "repo": "nautilusbits/skynet-godot"
     },
     {
       "games": [
@@ -3495,6 +3472,98 @@
       ],
       "status": "verified",
       "note": "Moved by its author from GitHub (account suspended) to GitLab, 2026-12-11; systems written by hand."
+    },
+    {
+      "games": [
+        {
+          "title": "The Terminator: SkyNET",
+          "aliases": [
+            "SkyNET",
+            "Terminator: SkyNET"
+          ]
+        },
+        {
+          "title": "The Terminator: Future Shock",
+          "aliases": [
+            "Future Shock",
+            "Terminator: Future Shock"
+          ]
+        }
+      ],
+      "platform": "pc",
+      "method": "fan_port",
+      "project": "skynet-sdl",
+      "url": "https://github.com/nautilusbits/skynet-sdl",
+      "repo": "nautilusbits/skynet-sdl"
+    },
+    {
+      "games": [
+        {
+          "title": "MDK"
+        }
+      ],
+      "platform": "pc",
+      "method": "fan_port",
+      "project": "mdk-sdl",
+      "url": "https://github.com/nautilusbits/mdk-sdl",
+      "repo": "nautilusbits/mdk-sdl"
+    },
+    {
+      "games": [
+        {
+          "title": "Super Mario Bros. Wonder",
+          "aliases": [
+            "Super Mario Wonder"
+          ]
+        }
+      ],
+      "platform": "switch",
+      "method": "recomp",
+      "project": "SuperWonders",
+      "url": "https://github.com/vfjoo888/SuperWonders",
+      "repo": "vfjoo888/SuperWonders"
+    },
+    {
+      "games": [
+        {
+          "title": "Pokémon Pokopia",
+          "aliases": [
+            "Pokopia"
+          ]
+        }
+      ],
+      "platform": "switch2",
+      "method": "recomp",
+      "project": "Recompia",
+      "url": "https://github.com/Dittobyte/Recompia",
+      "repo": "Dittobyte/Recompia"
+    },
+    {
+      "games": [
+        {
+          "title": "Downhill Domination"
+        }
+      ],
+      "platform": "ps2",
+      "method": "fan_port",
+      "project": "Downhill Revived",
+      "url": "https://github.com/skuza-oss/downhill-revived",
+      "repo": "skuza-oss/downhill-revived"
+    },
+    {
+      "games": [
+        {
+          "title": "The Legend of Zelda: Phantom Hourglass"
+        },
+        {
+          "title": "The Legend of Zelda: Spirit Tracks"
+        }
+      ],
+      "platform": "nds",
+      "method": "recomp",
+      "project": "Phantom Tracks",
+      "url": "https://github.com/dguillot-gh/phantom-tracks",
+      "repo": "dguillot-gh/phantom-tracks"
     }
   ]
 }

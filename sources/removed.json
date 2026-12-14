@@ -122,6 +122,35 @@
         "url": "https://github.com/Dipshet/GracemeriaRecomp",
         "repo": "Dipshet/GracemeriaRecomp"
       }
+    },
+    {
+      "repo": "nautilusbits/skynet-godot",
+      "reason": "gone",
+      "date": "2026-12-14",
+      "note": "404; the same author's own nautilusbits/skynet-sdl (C++/SDL3 port of the same games) is listed as its own entry",
+      "entry": {
+        "games": [
+          {
+            "title": "The Terminator: SkyNET",
+            "aliases": [
+              "SkyNET",
+              "Terminator: SkyNET"
+            ]
+          },
+          {
+            "title": "The Terminator: Future Shock",
+            "aliases": [
+              "Future Shock",
+              "Terminator: Future Shock"
+            ]
+          }
+        ],
+        "platform": "pc",
+        "method": "fan_port",
+        "project": "skynet-godot",
+        "url": "https://github.com/nautilusbits/skynet-godot",
+        "repo": "nautilusbits/skynet-godot"
+      }
     }
   ]
 }
