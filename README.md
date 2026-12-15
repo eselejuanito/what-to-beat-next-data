@@ -7,7 +7,7 @@ Rebuilt every day by GitHub Actions and published at **https://eselejuanito.gith
 | File | What |
 |---|---|
 | `index.json` | version, date, sources and licenses, list of files |
-| `ports.json` | fan ports, recompilations, PortMaster (Linux handhelds) and nxnative (Switch games on Apple chips): the game, the project, the systems it runs on |
+| `ports.json` | fan ports, recompilations, PortMaster (Linux handhelds), nxnative (Switch games on Apple chips) and DroidPlay (Switch games on Android): the game, the project, the systems it runs on |
 | `igdb.json` | release year, rating and time to beat (from IGDB) of the catalog's games, for the extension's catalog page. A time IGDB lacks may come from HowLongToBeat (the game then has `hltb: [fields]`); games IGDB does not have at all, but with a time, are under `hltbOnly` |
 | `news.json` | what became playable since the previous build, kept 60 days: `{ since: { "<console or pc>|<key>": { since, hosts?, emu? } } }`. The extension shows it as "New since your last visit" and counts it for the icon's number. Made by comparing with the files already published (`scripts/news.mjs`); a platform whose list shrank or jumped by a flood adds nothing |
 | `classics.json` | well-liked games (IGDB: 60 %+ from 10+ votes) of the consoles without an emulator list, NES to Switch and arcade, each with its year, rating, votes and time; taken again monthly |
@@ -38,6 +38,7 @@ Status: `verified` (playable, or an official build of the port for that system),
 | [RPCS3 compatibility list](https://rpcs3.net/compatibility) | PlayStation 3 | RPCS3's public API; credited and linked |
 | [PortMaster](https://portmaster.games/) (`ports.json` of [PortMaster-New](https://github.com/PortsMaster/PortMaster-New)'s latest release) | ports for Linux handhelds | MIT |
 | [nxnative](https://github.com/seedds/nxnative) games table | Switch games run natively on Mac, iPhone and iPad | MIT |
+| [DroidPlay Core](https://github.com/enjoyerofslop/droidplay-core) Game Status table | Switch games run natively on Android phones and handhelds | MIT |
 | [IGDB](https://www.igdb.com/) API (Twitch credentials as repository secrets) | years, ratings, times to beat | IGDB's terms: non-commercial use, credited |
 | [Dolphin wiki](https://wiki.dolphin-emu.org/) ratings | GameCube, Wii | CC BY-SA 3.0 |
 | [Cemu compatibility list](https://compat.cemu.info/) | Wii U | no license stated: titles and ratings only, credited and linked |

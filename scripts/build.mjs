@@ -11,6 +11,7 @@
 //   SharpEmu, KytyPS5   PlayStation 5 emulators' compatibility lists (sharpemu-site: MIT; kytyps5.github.io: GPL-2.0)
 //   IGDB                year, rating and time to beat of those games (igdb.mjs; needs the IGDB_* secrets)
 //   nxnative            Switch games whose own code runs natively on Apple chips (its games table, MIT)
+//   DroidPlay Core      nxnative's Android port: its README's Game Status table (MIT)
 // Only facts and links to each project's own page; never game files. Node 20+, no dependencies.
 // Usage: node scripts/build.mjs [--offline <dir with rpcs3/*.json and GameIndex.yaml>]   (GITHUB_TOKEN optional)
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
@@ -147,6 +148,41 @@ export async function nxnative() {
     games, platform: 'switch', method: 'native_layer', project: 'nxnative', url: 'https://github.com/seedds/nxnative',
     hosts: ['ios-arm64', 'macos-arm64'], status: 'verified', release: null, needs: ['game-files', 'console-keys'],
   }] : [];
+}
+
+// ---- DroidPlay Core: nxnative's Android port (Switch and Switch 2 games on arm64 Android phones and handhelds) --
+// Its README's Game Status table: "Playable – …" rows are verified, "In-game" experimental; "In-game, blocked",
+// "Menus", "Boots" and "Doesn't run" are left out. Each row's game cell ends with the version tested.
+export function droidplayGames(readme) {
+  const rows = [];
+  let inTable = false;
+  for (const line of (readme || '').split('\n')) {
+    if (/^\|\s*Game\s*\|\s*Device\s*\|\s*State\s*\|/.test(line)) { inTable = true; continue; }
+    if (!inTable) continue;
+    if (!line.startsWith('|')) { if (rows.length) break; continue; }
+    const cells = line.split('|').slice(1, -1).map((cell) => cell.replace(/\*\*/g, '').trim());
+    if (cells.length < 3 || /^-+$/.test(cells[0])) continue;
+    const switch2 = /\(Switch 2\)/i.test(cells[0]);
+    const title = cells[0].replace(/\s*\(Switch 2\)/i, '').replace(/\s+v?\d+(\.\d+)*[a-z]?$/i, '').trim();
+    const state = cells[2];
+    const status = /^Playable/i.test(state) ? 'verified' : /^In-game(?!,\s*blocked)/i.test(state) ? 'experimental' : null;
+    if (title && status) rows.push({ title, platform: switch2 ? 'switch2' : 'switch', status });
+  }
+  return rows;
+}
+
+export async function droidplay() {
+  const readme = await get('https://raw.githubusercontent.com/enjoyerofslop/droidplay-core/HEAD/README.md', { json: false });
+  const groups = new Map();
+  for (const { title, platform, status } of droidplayGames(readme)) {
+    const id = `${platform}|${status}`;
+    if (!groups.has(id)) groups.set(id, { platform, status, games: [] });
+    groups.get(id).games.push({ title, keys: [matchKey(title)] });
+  }
+  return [...groups.values()].map(({ platform, status, games }) => ({
+    games, platform, method: 'native_layer', project: 'DroidPlay', url: 'https://github.com/enjoyerofslop/droidplay-core',
+    hosts: ['android-arm64'], status, release: null, needs: ['game-files', 'console-keys'],
+  }));
 }
 
 // ---- Emulators: one file per console, games grouped by title, best status of any of their serials --
@@ -346,6 +382,7 @@ const SOURCES = [
   { id: 'rpcs3', name: 'RPCS3 compatibility list', url: 'https://rpcs3.net/compatibility', license: 'RPCS3 public API, linked back', note: 'PlayStation 3' },
   { id: 'portmaster', name: 'PortMaster', url: 'https://portmaster.games/', license: 'MIT', note: 'Linux handhelds' },
   { id: 'nxnative', name: 'nxnative', url: 'https://github.com/seedds/nxnative', license: 'MIT', note: 'Switch games on Apple chips' },
+  { id: 'droidplay', name: 'DroidPlay Core', url: 'https://github.com/enjoyerofslop/droidplay-core', license: 'MIT', note: 'Switch games on Android' },
   { id: 'dolphin', name: 'Dolphin wiki ratings', url: 'https://wiki.dolphin-emu.org/', license: 'CC BY-SA 3.0 (emu/gamecube.json, emu/wii.json)', note: 'GameCube and Wii' },
   { id: 'cemu', name: 'Cemu compatibility list', url: 'https://compat.cemu.info/', license: 'no license stated; titles and ratings only, linked back', note: 'Wii U' },
   { id: 'ppsspp', name: 'PPSSPP compatibility reports', url: 'https://report.ppsspp.org/games', license: 'no license stated; titles and ratings only, linked back', note: 'PSP' },
@@ -366,7 +403,7 @@ async function main() {
   const BASE = 'https://eselejuanito.github.io/what-to-beat-next-data/';
 
   const curated = await ports();
-  const portList = [...curated, ...await portmaster(curated), ...await nxnative()];
+  const portList = [...curated, ...await portmaster(curated), ...await nxnative(), ...await droidplay().catch((error) => { console.log(`::warning::droidplay: ${error.message}`); return []; })];
   await write('ports.json', { generated, ports: portList });
   // One site down keeps that console's last published list instead of stopping the whole build.
   const orPublished = async (platforms, build) => {

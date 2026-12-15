@@ -23,6 +23,7 @@ jobs:
           node-version: 22
       - run: node scripts/hosts.test.mjs
       - run: node scripts/ports.test.mjs
+      - run: node scripts/droidplay.test.mjs
       - run: node scripts/hltb.test.mjs
       - run: node scripts/news.test.mjs
       - run: node scripts/demos.test.mjs

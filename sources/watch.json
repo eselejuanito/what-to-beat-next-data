@@ -16,6 +16,11 @@
       "what": "Switch games on Apple chips"
     },
     {
+      "name": "DroidPlay Core",
+      "url": "https://github.com/enjoyerofslop/droidplay-core",
+      "what": "Switch games on Android (its Game Status table)"
+    },
+    {
       "name": "PCSX2 GameIndex",
       "url": "https://github.com/PCSX2/pcsx2",
       "what": "PS2"
@@ -92,6 +97,11 @@
       "name": "Switch 2 emulators: Eden NX2 (fork on git.eden-emu.dev/Takoroka/eden-nx2), Pound (github.com/pound-emu/pound), oboromi, Eglantine",
       "url": "https://git.eden-emu.dev/Takoroka/eden-nx2",
       "what": "Switch 2, very early (no compatibility list yet, Windows builds only): add 'switch2' as a console once one publishes which games run. Never link third-party download sites (glitchmod.com and the like); several fake 'Switch 2 emulator' downloads circulate"
+    },
+    {
+      "name": "S2Arm",
+      "url": "https://github.com/jhaizhou-ops/S2Arm/blob/main/docs/%E5%85%BC%E5%AE%B9%E6%80%A7%E6%B8%85%E5%8D%95.md",
+      "what": "Switch / Switch 2 on iPhone, iPad, Mac and Android (Apache-2.0). Its verified list (2026-12-14) names title IDs only, with 3 games on iPhone, 2 on Android and none on Mac: becomes a source once it names its games or grows"
     },
     {
       "name": "New native layers like nxnative or AnyPS5",
