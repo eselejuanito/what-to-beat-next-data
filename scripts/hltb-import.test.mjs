@@ -17,14 +17,14 @@ assert.strictEqual(rows[1].name, 'Some, Game "Quoted"');
 
 const { rows: compacted, stats } = compact(rows);
 assert.deepStrictEqual(compacted, [
-  [1, 'Pokkén Tournament', 2016, 'wiiu,pc', 12, 0, 30.5, 20],
+  [1, 'Pokkén Tournament', 2016, 'wiiu,pc,mobile', 12, 0, 30.5, 20],
   [5, 'Absurd Typo', 2001, 'pc', 0, 2, 0, 3],
 ]);
 assert.deepStrictEqual(stats, { csvRows: 5, games: 4, noTime: 1, demos: 1, kept: 2 });
 
 const [game] = expand(compacted);
 assert.deepStrictEqual([game.id, game.name, game.year, game.main, game.extra, game.full, game.polled], [1, 'Pokkén Tournament', 2016, 12, undefined, 30.5, 20]);
-assert.deepStrictEqual([...game.platforms], ['wiiu', 'pc']);
+assert.deepStrictEqual([...game.platforms], ['wiiu', 'pc', 'mobile']);
 assert.strictEqual(expand([[9, 'X', 0, '', 1, 0, 0, 0]])[0].year, null);   // year 0 = unknown
 assert.strictEqual(cleanName('  Jak &amp; Daxter®   Collection '), 'Jak & Daxter Collection');
 console.log('hltb-import.test: ok');

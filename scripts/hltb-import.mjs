@@ -23,7 +23,7 @@ export const HLTB_PLATFORMS = {
   nes: ['NES'], snes: ['Super Nintendo'], n64: ['Nintendo 64'], gamecube: ['Nintendo GameCube'], wii: ['Wii'], wiiu: ['Wii U'],
   switch: ['Nintendo Switch'], switch2: ['Nintendo Switch 2'], gb: ['Game Boy'], gbc: ['Game Boy Color'], gba: ['Game Boy Advance'], nds: ['Nintendo DS'], '3ds': ['Nintendo 3DS'],
   genesis: ['Sega Mega Drive/Genesis'], mastersystem: ['Sega Master System'], gamegear: ['Sega Game Gear'], segacd: ['Sega CD'],
-  '32x': ['Sega 32X'], saturn: ['Sega Saturn'], dreamcast: ['Dreamcast'], arcade: ['Arcade'], neogeo: ['Neo Geo'], pce: ['TurboGrafx-16'], pcecd: ['TurboGrafx-CD'],
+  '32x': ['Sega 32X'], saturn: ['Sega Saturn'], dreamcast: ['Dreamcast'], arcade: ['Arcade'], neogeo: ['Neo Geo'], pce: ['TurboGrafx-16'], pcecd: ['TurboGrafx-CD'], mobile: ['Mobile'],
 };
 const ID_OF = new Map(Object.entries(HLTB_PLATFORMS).flatMap(([id, names]) => names.map((name) => [name, id])));
 

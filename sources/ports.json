@@ -3564,6 +3564,25 @@
       "project": "Phantom Tracks",
       "url": "https://github.com/dguillot-gh/phantom-tracks",
       "repo": "dguillot-gh/phantom-tracks"
+    },
+    {
+      "games": [
+        {
+          "title": "NieR Re[in]carnation",
+          "aliases": [
+            "NieR Reincarnation"
+          ]
+        }
+      ],
+      "platform": "mobile",
+      "method": "fan_port",
+      "project": "NieR Re[in]carnation PC",
+      "url": "https://github.com/AllenWalkerED/nier-reincarnation-pc",
+      "repo": "AllenWalkerED/nier-reincarnation-pc",
+      "extraHosts": [
+        "windows-x64"
+      ],
+      "note": "The Android game run as a Windows program (Linux through Wine/Proton) with the fan-made Lunar Tear server running locally; the player's own copy of the game, nothing included."
     }
   ]
 }

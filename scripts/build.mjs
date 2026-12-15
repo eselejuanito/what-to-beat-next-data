@@ -95,7 +95,8 @@ export async function ports(list) {
         continue;
       }
       if (latest) {
-        hosts = [...new Set(latest.assets.flatMap((asset) => hostsOf(asset.name)))].sort();
+        // extraHosts: systems a release file does not name ("Game-v1.4.zip" for Windows), written by hand.
+        hosts = [...new Set([...latest.assets.flatMap((asset) => hostsOf(asset.name)), ...(port.extraHosts || [])])].sort();
         release = { version: latest.tag_name, date: (latest.published_at || '').slice(0, 10) };
       }
       if (!hosts.length) hosts = port.hosts || [];

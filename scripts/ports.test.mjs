@@ -16,4 +16,7 @@ const entry = (repo) => ({ games: [{ title: repo }], platform: 'pc', method: 're
 const out = await ports(['x/ok', 'x/blocked', 'x/gone', 'x/no-releases'].map(entry));
 assert.deepStrictEqual(out.map((port) => port.project), ['x/ok', 'x/no-releases']);
 assert.deepStrictEqual(out[0].hosts, ['windows-x64']);
+// extraHosts adds what a release file does not name.
+const [extra] = await ports([{ ...entry('x/ok'), extraHosts: ['linux-x64'] }]);
+assert.deepStrictEqual(extra.hosts, ['linux-x64', 'windows-x64']);
 console.log('ports.test: ok');

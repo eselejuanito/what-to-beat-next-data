@@ -21,7 +21,7 @@ export const PLATFORMS = {
   xbox: [11], xbox360: [12], nes: [18], snes: [19], n64: [4], gamecube: [21], wii: [5], wiiu: [41],
   switch: [130], switch2: [508], gb: [33], gbc: [22], gba: [24], nds: [20], '3ds': [37],
   genesis: [29], mastersystem: [64], gamegear: [35], segacd: [78], '32x': [30], saturn: [32], dreamcast: [23],
-  arcade: [52], neogeo: [80], pce: [86], pcecd: [150],
+  arcade: [52], neogeo: [80], pce: [86], pcecd: [150], mobile: [34, 39],
 };
 
 export async function token() {
