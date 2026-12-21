@@ -3629,6 +3629,18 @@
       "url": "https://github.com/Glenn332/Empire-At-War-Browser-Edition",
       "repo": "Glenn332/Empire-At-War-Browser-Edition",
       "status": "experimental"
+    },
+    {
+      "games": [
+        {
+          "title": "Vagrant Story"
+        }
+      ],
+      "platform": "ps1",
+      "method": "fan_port",
+      "project": "VS Reimagined",
+      "url": "https://github.com/HDRcade-TylerFreeman/vagrant-story-reimagined",
+      "repo": "HDRcade-TylerFreeman/vagrant-story-reimagined"
     }
   ]
 }
