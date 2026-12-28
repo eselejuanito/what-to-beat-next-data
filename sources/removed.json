@@ -151,6 +151,24 @@
         "url": "https://github.com/nautilusbits/skynet-godot",
         "repo": "nautilusbits/skynet-godot"
       }
+    },
+    {
+      "repo": "sonicfreak1337/SARecomp",
+      "reason": "gone",
+      "date": "2026-12-28",
+      "note": "404; the author's account has no public repositories left and nothing on GitLab or Codeberg. Player124413/SARecomp is somebody else's copy: it does not count",
+      "entry": {
+        "games": [
+          {
+            "title": "Sonic Adventure"
+          }
+        ],
+        "platform": "dreamcast",
+        "method": "recomp",
+        "project": "SARecomp",
+        "url": "https://github.com/sonicfreak1337/SARecomp",
+        "repo": "sonicfreak1337/SARecomp"
+      }
     }
   ]
 }

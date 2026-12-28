@@ -40,6 +40,9 @@ const cases = {
   's25client_src_v0.9.5.tar.gz': [],
   'TheForceEngine-PDB-v1.22.420.zip': [],
   'nblood_win64_20260914-r14388.7z': ['windows-x64'],
+  'ffmpeg-8.1.4.tar.xz': [],
+  'K2XPC-x86_64.AppImage': ['linux-x64'],
+  'xenogears-pc-2026.12.27.1-android-x86_64.apk': ['android-x64'],
 };
 for (const [name, want] of Object.entries(cases)) assert.deepStrictEqual(hostsOf(name), want, name);
 assert.strictEqual(matchKey('Ōkami™'), 'okami');

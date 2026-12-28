@@ -50,10 +50,11 @@ async function get(url, { json = true, headers = {} } = {}) {
 // ---- Ports: systems from the names of the latest release's files ----------------------------------
 
 // "OpenMW-0.51.0-macOS-arm64.dmg" -> ["macos-arm64"]; a Mac file with no architecture is taken as
-// both (universal builds rarely say so). Debug symbols, sources and checksums say nothing.
+// both (universal builds rarely say so). Debug symbols, sources (FFmpeg's own archive too,
+// attached for its license) and checksums say nothing.
 export function hostsOf(name) {
   const file = name.toLowerCase();
-  if (/(^pdb|-pdb-|debug|symbols|(sources?|src)[._-]|dev-tools|sha\d*sums|\.sha\d+$|\.sig$|\.asc$|\.zsync$|\.json$|checksum)/.test(file)) return [];
+  if (/(^ffmpeg-[\d.]+\.tar|^pdb|-pdb-|debug|symbols|(sources?|src)[._-]|dev-tools|sha\d*sums|\.sha\d+$|\.sig$|\.asc$|\.zsync$|\.json$|checksum)/.test(file)) return [];
   const arm = /(arm64|aarch64|armv8|apple-?silicon|[-_.]arm[-_.])/.test(file);
   const x64 = /(x86[_-]64|x64|amd64|win64|64-?bit)/.test(file);
   const universal = /universal/.test(file);

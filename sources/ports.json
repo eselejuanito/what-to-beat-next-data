@@ -993,6 +993,18 @@
         },
         {
           "title": "Planet of Lana"
+        },
+        {
+          "title": "Neon White"
+        },
+        {
+          "title": "Slime Rancher 2"
+        },
+        {
+          "title": "Super Bomberman Collection"
+        },
+        {
+          "title": "Bluey: The Videogame"
         }
       ],
       "platform": "ps5",
@@ -1001,7 +1013,7 @@
       "url": "https://github.com/boykopovar/AnyPS5",
       "repo": "boykopovar/AnyPS5",
       "status": "experimental",
-      "note": "Hand-picked from its Game bring-up discussions: games reported as playable (2026-10-30, 2026-11-02, 2026-11-09, 2026-11-16, 2026-11-23, 2026-11-30, 2026-12-07, 2026-12-21)."
+      "note": "Hand-picked from its Game bring-up discussions: games reported as playable (2026-10-30, 2026-11-02, 2026-11-09, 2026-11-16, 2026-11-23, 2026-11-30, 2026-12-07, 2026-12-21, 2026-12-28)."
     },
     {
       "games": [
@@ -1387,8 +1399,8 @@
       "platform": "pc",
       "method": "fan_port",
       "project": "openQ4",
-      "url": "https://github.com/DarkMatter-Productions/openQ4",
-      "repo": "DarkMatter-Productions/openQ4"
+      "url": "https://github.com/openQ4/openQ4",
+      "repo": "openQ4/openQ4"
     },
     {
       "games": [
@@ -1501,18 +1513,6 @@
       "project": "chupathingyce",
       "url": "https://github.com/ChupathingyCE/chupathingyce",
       "repo": "ChupathingyCE/chupathingyce"
-    },
-    {
-      "games": [
-        {
-          "title": "Sonic Adventure"
-        }
-      ],
-      "platform": "dreamcast",
-      "method": "recomp",
-      "project": "SARecomp",
-      "url": "https://github.com/sonicfreak1337/SARecomp",
-      "repo": "sonicfreak1337/SARecomp"
     },
     {
       "games": [
@@ -3210,8 +3210,8 @@
       "platform": "pc",
       "method": "fan_port",
       "project": "openPR06",
-      "url": "https://github.com/DarkMatter-Productions/openPR06",
-      "repo": "DarkMatter-Productions/openPR06"
+      "url": "https://github.com/SLOPGATE/openPR06",
+      "repo": "SLOPGATE/openPR06"
     },
     {
       "games": [
@@ -3641,6 +3641,167 @@
       "project": "VS Reimagined",
       "url": "https://github.com/HDRcade-TylerFreeman/vagrant-story-reimagined",
       "repo": "HDRcade-TylerFreeman/vagrant-story-reimagined"
+    },
+    {
+      "games": [
+        {
+          "title": "Midnight Club: Los Angeles",
+          "aliases": [
+            "Midnight Club: Los Angeles - Complete Edition"
+          ]
+        }
+      ],
+      "platform": "xbox360",
+      "method": "recomp",
+      "project": "LARecomp",
+      "url": "https://github.com/mzzvxm/LARecomp",
+      "repo": "mzzvxm/LARecomp"
+    },
+    {
+      "games": [
+        {
+          "title": "Killzone 2"
+        }
+      ],
+      "platform": "ps3",
+      "method": "recomp",
+      "project": "K2XPC",
+      "url": "https://github.com/dodoflump/K2XPC",
+      "repo": "dodoflump/K2XPC",
+      "extraHosts": [
+        "windows-x64"
+      ]
+    },
+    {
+      "games": [
+        {
+          "title": "Halo 2"
+        }
+      ],
+      "platform": "xbox",
+      "method": "fan_port",
+      "project": "halo2-decompiled",
+      "url": "https://github.com/kirklandsig/halo2-decompiled",
+      "repo": "kirklandsig/halo2-decompiled",
+      "extraHosts": [
+        "windows-x64",
+        "android-arm64"
+      ],
+      "note": "The native port built from the decompilation, published as test builds, one system per release (hence extraHosts). Two testers have played the campaign to its end on Windows."
+    },
+    {
+      "games": [
+        {
+          "title": "The Legend of Zelda: A Link to the Past"
+        }
+      ],
+      "platform": "snes",
+      "method": "fan_port",
+      "project": "Triforge",
+      "url": "https://github.com/Lejiww/Triforge",
+      "repo": "Lejiww/Triforge"
+    },
+    {
+      "games": [
+        {
+          "title": "Final Fantasy X"
+        }
+      ],
+      "platform": "ps2",
+      "method": "recomp",
+      "project": "ffx-recomp",
+      "url": "https://github.com/Squall1904/ffx-recomp",
+      "repo": "Squall1904/ffx-recomp"
+    },
+    {
+      "games": [
+        {
+          "title": "Pokémon Legends: Arceus"
+        }
+      ],
+      "platform": "switch",
+      "method": "recomp",
+      "project": "Ceus",
+      "url": "https://github.com/Dittobyte/Ceus",
+      "repo": "Dittobyte/Ceus"
+    },
+    {
+      "games": [
+        {
+          "title": "Pokémon Scarlet"
+        },
+        {
+          "title": "Pokémon Violet"
+        }
+      ],
+      "platform": "switch",
+      "method": "recomp",
+      "project": "PokeV-Recomp",
+      "url": "https://github.com/didslima/PokeV-Recomp",
+      "repo": "didslima/PokeV-Recomp"
+    },
+    {
+      "games": [
+        {
+          "title": "Crash Bandicoot: The Wrath of Cortex"
+        }
+      ],
+      "platform": "ps2",
+      "method": "fan_port",
+      "project": "crashwoc-nuworld",
+      "url": "https://github.com/denzi-gh/crashwoc-nuworld",
+      "repo": "denzi-gh/crashwoc-nuworld"
+    },
+    {
+      "games": [
+        {
+          "title": "Xenogears"
+        }
+      ],
+      "platform": "ps1",
+      "method": "fan_port",
+      "project": "xenogears-pc",
+      "url": "https://github.com/EtherAura/xenogears-pc",
+      "repo": "EtherAura/xenogears-pc"
+    },
+    {
+      "games": [
+        {
+          "title": "The Order: 1886"
+        }
+      ],
+      "platform": "ps4",
+      "method": "fan_port",
+      "project": "Actually Alive",
+      "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive",
+      "repo": "DivinusX/a-port-of-the-order-1886-thats-actually-alive",
+      "status": "experimental"
+    },
+    {
+      "games": [
+        {
+          "title": "God of War",
+          "aliases": [
+            "God of War HD"
+          ]
+        },
+        {
+          "title": "God of War II",
+          "aliases": [
+            "God of War II HD"
+          ]
+        }
+      ],
+      "platform": "ps3",
+      "method": "fan_port",
+      "project": "gowc-pc",
+      "url": "https://github.com/Supermedo/gowc-pc",
+      "repo": "Supermedo/gowc-pc",
+      "extraHosts": [
+        "windows-x64"
+      ],
+      "status": "experimental",
+      "note": "The two games of the PS3 God of War Collection. Neither has been played from start to finish yet."
     }
   ]
 }
