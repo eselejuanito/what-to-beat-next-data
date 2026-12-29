@@ -3802,6 +3802,19 @@
       ],
       "status": "experimental",
       "note": "The two games of the PS3 God of War Collection. Neither has been played from start to finish yet."
+    },
+    {
+      "games": [
+        {
+          "title": "Enter the Matrix"
+        }
+      ],
+      "platform": "xbox",
+      "method": "recomp",
+      "project": "Enter the Matrix Remastered",
+      "url": "https://github.com/TheRealAfsan/Enter-the-Matrix-Remastered",
+      "repo": "TheRealAfsan/Enter-the-Matrix-Remastered",
+      "note": "Needs the player's own disc. An optional, separate HD pack holds AI-upscaled versions of the game's textures; added by the owner's decision (2026-12-29)."
     }
   ]
 }
